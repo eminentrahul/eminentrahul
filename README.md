@@ -1,102 +1,249 @@
-<h1 align="center">Hello there 👋, It's Rahul</h1>
-<h3 align="center">iOS Developer</h3>
+<!--
+  Rahul Ravi Prakash · github.com/eminentrahul
+  GitHub profile README — readable first, playful second.
+  Interactive within GitHub's rules (no JS/CSS in READMEs):
+  animated header + typing line, clickable nav, collapsible sections,
+  live project cards, live stats that follow light/dark mode.
+-->
 
-<p align="center"> 
-  <img src="https://komarev.com/ghpvc/?username=eminentrahul&label=Profile%20views&color=0e75b6&style=flat" alt="eminentrahul" />
-<a href="https://twitter.com/eminentrahul" target="blank"><img src="https://img.shields.io/twitter/follow/eminent_rahul?style=social" alt="eminentrahul" /></a> 
-</p>
+<div align="center">
 
-<p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=eminentrahul&no-frame=true&column=5&margin-w=15&margin-h=15&theme=onedark" alt="eminentrahul" /></a> </p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F05138,50:A259FF,100:0A84FF&height=220&section=header&text=Rahul%20Ravi%20Prakash&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=iOS%20Developer%20%C2%B7%20Swift%20%2F%20SwiftUI&descAlignY=58&descSize=20" alt="Rahul Ravi Prakash — iOS Developer" width="100%" />
 
-- 🌱 I’m currently learning **SwiftUI**
+<a href="https://github.com/eminentrahul">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=F05138&center=true&vCenter=true&width=640&lines=Building+iOS+apps+with+Swift;Currently+learning+SwiftUI+%F0%9F%8C%B1;Ask+me+about+iOS+Development+%F0%9F%92%AC;Let%27s+build+something+people+love+%F0%9F%9A%80" alt="Building iOS apps with Swift · Currently learning SwiftUI · Ask me about iOS Development" />
+</a>
 
-- 💬 Ask me about **iOS Development**
+<br/>
 
-- 📫 How to reach me **rrp.nitdgp@gmail.com**
+<a href="#about-me"><img src="https://img.shields.io/badge/%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB_About_Me-0A84FF?style=for-the-badge" alt="About Me" /></a>
+<a href="#featured-projects"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Projects-F05138?style=for-the-badge" alt="Projects" /></a>
+<a href="#skills--tools"><img src="https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_Skills-A259FF?style=for-the-badge" alt="Skills" /></a>
+<a href="#github-stats"><img src="https://img.shields.io/badge/%F0%9F%93%8A_Stats-30D158?style=for-the-badge" alt="Stats" /></a>
+<a href="#connect-with-me"><img src="https://img.shields.io/badge/%F0%9F%93%AB_Connect-FF9F0A?style=for-the-badge" alt="Connect" /></a>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://codepen.io/eminentrahul" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="eminentrahul" height="30" width="40" /></a>
-<a href="https://twitter.com/eminentrahul" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="eminentrahul" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/rahul-ravi-prakash" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="rahul-ravi-prakash" height="30" width="40" /></a>
-<a href="https://www.behance.net/eminentrahul" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg" alt="eminentrahul" height="30" width="40" /></a>
-</p>
-<hr align="left" width="50%">
-<h3 align="left">Languages and Tools:</h3>
+<br/><br/>
 
-<p align="left"> 
-  
-   
-   <p>
-   <h4 align="left">Programming Languages</h4>
-  <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40" hspace="20"/> </a>
-  <a href="https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apple_objectivec/apple_objectivec-icon.svg" alt="objectivec" width="40" height="40" hspace="20"/> </a> 
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40" hspace="20" hspace="20"/> </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40" hspace="20"/> </a>
-   <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40" hspace="20" hspace="20"/> </a> 
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40" hspace="20"/> </a>
-  </p>
-  
-   
-   <p>
-   <h4 align="left">Mobile App Development</h4>
- 
-  <a href="_blanck" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apple/apple-tile.svg" alt="iOS" width="40" height="40"/> </a>
-  </p>
-  
-   
-   <p>
-   <h4 align="left">Frontend Development</h4>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40" hspace="20"/> </a>
-   <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40" hspace="20"/> </a> 
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40" hspace="20"/> </a>
-   <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40" hspace="20"/> </a> 
-  </p>
-   
-   <p>
-   <h4 align="left">Backend Development</h4>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40" hspace="20"/> </a> 
-  <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40" hspace="20"/> </a> 
-  </p>
-  
-  <p>
-   <h4 align="left">Database</h4>
-   <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40" hspace="20"/> </a> 
-    <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40" hspace="20"/> </a>
-  <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40" hspace="20"/> </a> 
-  <a href="https://realm.io/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/bestofjs/bestofjs-webui/8665e8c267a0215f3159df28b33c365198101df5/public/logos/realm.svg" alt="realm" width="40" height="40" hspace="20"/> </a>
-  </p>
-  
-   <p>
-  <h4 align="left">Backend as a Service(BaaS)</h4>
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40" hspace="20"/> </a> 
-   <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40" hspace="20"/> </a> 
-  </p>
-  
-  <p>
-   <h4 align="left">Devops</h4>
-   <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40" hspace="20"/> </a>
-  </p>
-  
-  <p>
-   <h4 align="left">Other</h4>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40" hspace="20"/> </a>
-  </p>
-  
-   <p>
-  <h4 align="left">UI/UX</h4>
-  <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40" hspace="20"/> </a>
-  <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40" hspace="20"/> </a>
-  <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40" hspace="20"/> </a> 
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40" hspace="20"/> </a>
-  </p>
-<hr align="left" width="50%">
-</p>
-<p>
-<p align="center"><img align="center" height= "150" src="https://github-readme-stats.vercel.app/api/top-langs?username=eminentrahul&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="eminentrahul" /></p>
+<img src="https://komarev.com/ghpvc/?username=eminentrahul&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+<a href="https://github.com/eminentrahul?tab=followers"><img src="https://img.shields.io/github/followers/eminentrahul?label=Followers&style=social" alt="GitHub followers" /></a>
+<a href="https://twitter.com/eminentrahul"><img src="https://img.shields.io/twitter/follow/eminent_rahul?style=social" alt="Twitter followers" /></a>
 
-<p align="center"><img align="left" height= "150" src="https://github-readme-stats.vercel.app/api?username=eminentrahul&show_icons=true&locale=en&theme=tokyonight" alt="eminentrahul" /></p>
+</div>
 
-<p align="center"><img align="right" height= "150" src="https://github-readme-streak-stats.herokuapp.com/?user=eminentrahul&theme=tokyonight&layout=compact&show_icons=true" alt="eminentrahul" /></p>
+---
 
-</p>
+## 👨‍💻 About Me
+
+Hi, I'm **Rahul** — an **iOS Developer** who builds apps with **Swift**, and I'm currently levelling up in **SwiftUI** 🌱
+
+- 🔭 &nbsp;I build for **iOS** — from idea and UI to a polished, shippable app
+- 🌱 &nbsp;Currently learning **SwiftUI**
+- 💬 &nbsp;Ask me about **iOS Development**
+- 📫 &nbsp;Reach me at **[rrp.nitdgp@gmail.com](mailto:rrp.nitdgp@gmail.com)**
+
+```swift
+struct Rahul: Developer {
+    let role     = "iOS Developer"
+    let stack    = ["Swift", "SwiftUI", "Objective-C", "Firebase"]
+    let learning = "SwiftUI"
+    let askMe    = ["iOS Development", "App UI", "Shipping apps"]
+
+    func sayHello() {
+        print("Let's build something people love 🚀")
+    }
+}
+```
+
+<details>
+<summary><b>👀 &nbsp;Click to expand — what I'm focused on right now</b></summary>
+<br/>
+
+| 🎯 Focus | 💡 What it means |
+|---|---|
+| **SwiftUI** | Building modern, declarative iOS interfaces |
+| **Clean app architecture** | Code that's easy to read, test and extend |
+| **Delightful UI** | Design details users can feel (Figma → Swift) |
+| **Shipping** | Small, finished apps over big, unfinished ones |
+
+</details>
+
+<details>
+<summary><b>🎮 &nbsp;Click to expand — easter egg</b></summary>
+<br/>
+
+```bash
+$ sudo hire rahul
+[sudo] permission granted ✅
+→ rrp.nitdgp@gmail.com
+```
+
+</details>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/eminentrahul/KwizApp">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=eminentrahul&repo=KwizApp&theme=tokyonight&hide_border=true" alt="KwizApp" />
+</a>
+<a href="https://github.com/eminentrahul/PhoodApp">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=eminentrahul&repo=PhoodApp&theme=tokyonight&hide_border=true" alt="PhoodApp" />
+</a>
+
+<a href="https://github.com/eminentrahul/SpendingsDiary">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=eminentrahul&repo=SpendingsDiary&theme=tokyonight&hide_border=true" alt="SpendingsDiary" />
+</a>
+<a href="https://github.com/eminentrahul/MacBatteryMonitor">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=eminentrahul&repo=MacBatteryMonitor&theme=tokyonight&hide_border=true" alt="MacBatteryMonitor" />
+</a>
+<a href="https://github.com/eminentrahul/Switch_Tabs">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=eminentrahul&repo=Switch_Tabs&theme=tokyonight&hide_border=true" alt="Switch_Tabs" />
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/eminentrahul?tab=repositories">
+  <img src="https://img.shields.io/badge/View_all_repositories-%E2%86%92-181717?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" />
+</a>
+
+</div>
+
+---
+
+## 🛠️ Skills & Tools
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=swift,py,js,c,cpp,react,html,css,bootstrap,nodejs,express,mongodb,mysql,sqlite,firebase,aws,git,figma,ps,ai&perline=10" alt="Swift, Python, JavaScript, C, C++, React, HTML, CSS, Bootstrap, Node.js, Express, MongoDB, MySQL, SQLite, Firebase, AWS, Git, Figma, Photoshop, Illustrator" />
+
+</div>
+
+<br/>
+
+| Area | Tools |
+|---|---|
+| **📱 Mobile** | Swift · SwiftUI · Objective-C · iOS |
+| **💻 Languages** | Swift · Objective-C · Python · JavaScript · C · C++ |
+| **🌐 Frontend** | React · HTML5 · CSS3 · Bootstrap |
+| **⚙️ Backend** | Node.js · Express |
+| **🗄️ Database** | MongoDB · MySQL · SQLite · Realm |
+| **☁️ BaaS & DevOps** | Firebase · Heroku · AWS |
+| **🎨 UI / UX** | Figma · Photoshop · Adobe XD · Illustrator |
+| **🧰 Other** | Git |
+
+<details>
+<summary><b>🧰 &nbsp;Click to expand — the full toolbox</b></summary>
+<br/>
+
+<div align="center">
+
+**Programming Languages**
+
+<img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
+<img src="https://img.shields.io/badge/Objective--C-438EFF?style=flat-square&logo=apple&logoColor=white" alt="Objective-C" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
+<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+
+**Mobile & Frontend**
+
+<img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white" alt="iOS" />
+<img src="https://img.shields.io/badge/SwiftUI-0A84FF?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI" />
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+
+**Backend, Database & Cloud**
+
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+<img src="https://img.shields.io/badge/Realm-39477F?style=flat-square&logo=realm&logoColor=white" alt="Realm" />
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+<img src="https://img.shields.io/badge/Heroku-430098?style=flat-square&logo=heroku&logoColor=white" alt="Heroku" />
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" />
+
+**Design & Tools**
+
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
+<img src="https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white" alt="Photoshop" />
+<img src="https://img.shields.io/badge/Adobe_XD-FF61F6?style=flat-square&logo=adobexd&logoColor=white" alt="Adobe XD" />
+<img src="https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white" alt="Illustrator" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+
+</div>
+
+</details>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=eminentrahul&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=eminentrahul&show_icons=true&theme=default&hide_border=true&count_private=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=eminentrahul&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Rahul's GitHub stats" height="165" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=eminentrahul&layout=compact&theme=tokyonight&hide_border=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=eminentrahul&layout=compact&theme=default&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eminentrahul&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" height="165" />
+</picture>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=eminentrahul&theme=tokyonight&hide_border=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=eminentrahul&theme=default&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=eminentrahul&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</picture>
+
+</div>
+
+<details>
+<summary><b>📈 &nbsp;Click to expand — activity graph & trophies</b></summary>
+<br/>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=eminentrahul&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%" />
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=eminentrahul&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="GitHub trophies" />
+
+</div>
+
+</details>
+
+---
+
+## 📬 Connect With Me
+
+<div align="center">
+
+<a href="mailto:rrp.nitdgp@gmail.com"><img src="https://img.shields.io/badge/Email-rrp.nitdgp%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://twitter.com/eminentrahul"><img src="https://img.shields.io/badge/Twitter-%40eminentrahul-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
+<a href="https://github.com/eminentrahul"><img src="https://img.shields.io/badge/GitHub-%40eminentrahul-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+
+<br/>
+
+<a href="https://codepen.io/eminentrahul"><img src="https://img.shields.io/badge/CodePen-%40eminentrahul-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen" /></a>
+<a href="https://stackoverflow.com/users/rahul-ravi-prakash"><img src="https://img.shields.io/badge/Stack_Overflow-rahul--ravi--prakash-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
+<a href="https://www.behance.net/eminentrahul"><img src="https://img.shields.io/badge/Behance-%40eminentrahul-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" /></a>
+
+<br/><br/>
+
+**💬 Ask me about iOS Development — or just say hi 👋**
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A84FF,50:A259FF,100:F05138&height=120&section=footer" alt="" width="100%" />
