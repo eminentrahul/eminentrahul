@@ -83,7 +83,27 @@ $ sudo hire rahul
 
 ## 🚀 Featured Projects
 
+### ✨ Latest builds — live now
+
+| Project | What it is | Try it |
+|---|---|---|
+| **🎟️ Eventra** | Event management platform — Next.js web, Expo Android/iOS app, 9 Node.js microservices, separate attendee / organizer / admin interfaces | [Live demo](https://eventra-ten-ashy.vercel.app/) · [Code](https://github.com/eminentrahul/eventra) |
+| **📚 AlgoPathshala** | Learn DSA in your own language — 19 concepts with interactive animations, Listen / Watch / Read, 114 coding tests, badges & PDF certificates | [Live site](https://eminentrahul.github.io/algopathshala/) · [Code](https://github.com/eminentrahul/algopathshala) |
+
 <div align="center">
+
+<a href="https://github.com/eminentrahul/eventra">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=eminentrahul&repo=eventra&theme=tokyonight&hide_border=true" alt="Eventra" />
+</a>
+<a href="https://github.com/eminentrahul/algopathshala">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=eminentrahul&repo=algopathshala&theme=tokyonight&hide_border=true" alt="AlgoPathshala" />
+</a>
+
+<br/><br/>
+
+**📱 iOS apps**
+
+<br/><br/>
 
 <a href="https://github.com/eminentrahul/KwizApp">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=eminentrahul&repo=KwizApp&theme=tokyonight&hide_border=true" alt="KwizApp" />
