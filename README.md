@@ -89,6 +89,7 @@ $ sudo hire rahul
 |---|---|---|
 | **🎟️ Eventra** | Event management platform — Next.js web, Expo Android/iOS app, 9 Node.js microservices, separate attendee / organizer / admin interfaces | [Live demo](https://eventra-ten-ashy.vercel.app/) · [Code](https://github.com/eminentrahul/eventra) |
 | **📚 AlgoPathshala** | Learn DSA in your own language — 19 concepts with interactive animations, Listen / Watch / Read, 114 coding tests, badges & PDF certificates | [Live site](https://eminentrahul.github.io/algopathshala/) · [Code](https://github.com/eminentrahul/algopathshala) |
+| **📄 MD → PDF Converter** | Convert Markdown files to beautifully formatted PDF — free, instant, private, runs entirely in your browser | [Live site](https://md-to-pdf-converter.netlify.app/) · [Code](https://github.com/eminentrahul/md-to-pdf-converter) |
 
 <div align="center">
 
@@ -97,6 +98,9 @@ $ sudo hire rahul
 </a>
 <a href="https://github.com/eminentrahul/algopathshala">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=eminentrahul&repo=algopathshala&theme=tokyonight&hide_border=true" alt="AlgoPathshala" />
+</a>
+<a href="https://github.com/eminentrahul/md-to-pdf-converter">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=eminentrahul&repo=md-to-pdf-converter&theme=tokyonight&hide_border=true" alt="MD to PDF Converter" />
 </a>
 
 <br/><br/>
