@@ -88,7 +88,7 @@ $ sudo hire rahul
 | Project | What it is | Try it |
 |---|---|---|
 | **🎟️ Eventra** | Event management platform — Next.js web, Expo Android/iOS app, 9 Node.js microservices, separate attendee / organizer / admin interfaces | [Live demo](https://eventra-ten-ashy.vercel.app/) · [Code](https://github.com/eminentrahul/eventra) |
-| **📚 AlgoPathshala** | Learn DSA in your own language — 19 concepts with interactive animations, Listen / Watch / Read, 114 coding tests, badges & PDF certificates | [Live site](https://eminentrahul.github.io/algopathshala/) · [Code](https://github.com/eminentrahul/algopathshala) |
+| **📚 AlgoPathshala** | Learn DSA in your own language — 19 concepts with interactive animations, Listen / Watch / Read, 114 coding tests, badges & PDF certificates | [Live site](https://algopathshala.netlify.app/) · [Code](https://github.com/eminentrahul/algopathshala) |
 | **📄 MD → PDF Converter** | Convert Markdown files to beautifully formatted PDF — free, instant, private, runs entirely in your browser | [Live site](https://md-to-pdf-converter.netlify.app/) · [Code](https://github.com/eminentrahul/md-to-pdf-converter) |
 
 <div align="center">
