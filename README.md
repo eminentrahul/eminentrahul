@@ -87,6 +87,7 @@ $ sudo hire rahul
 
 | Project | What it is | Try it |
 |---|---|---|
+| **🪐 Celestial Universe** | Super futuristic full-astronomical website — 3D galaxy with warp drive, planets, galaxies, black holes, constellations & cosmology, ambient sound + narrated guided tour, and a live NASA / ISRO / ESA agency feed with daily headlines & upcoming launches | [Live site](https://eminentrahul.github.io/celestial-universe/) · [Code](https://github.com/eminentrahul/celestial-universe) |
 | **📊 ChartGallery** | iOS app showing 30 chart/graph types — trading candlesticks, data-science plots, business funnels — plus a live Chart Playground to edit data and copy generated Swift Charts code (SwiftUI, iOS 17+) | [Screenshots](https://github.com/eminentrahul/ChartGallery-iOS#-screenshots) · [Code](https://github.com/eminentrahul/ChartGallery-iOS) |
 | **🎟️ Eventra** | Event management platform — Next.js web, Expo Android/iOS app, 9 Node.js microservices, separate attendee / organizer / admin interfaces | [Live demo](https://eventra-ten-ashy.vercel.app/) · [Code](https://github.com/eminentrahul/eventra) |
 | **📚 AlgoPathshala** | Learn DSA in your own language — 19 concepts with interactive animations, Listen / Watch / Read, 114 coding tests, badges & PDF certificates | [Live site](https://algopathshala.netlify.app/) · [Code](https://github.com/eminentrahul/algopathshala) |
@@ -95,6 +96,9 @@ $ sudo hire rahul
 
 <div align="center">
 
+<a href="https://github.com/eminentrahul/celestial-universe">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=eminentrahul&repo=celestial-universe&theme=tokyonight&hide_border=true" alt="Celestial Universe" />
+</a>
 <a href="https://github.com/eminentrahul/ChartGallery-iOS">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=eminentrahul&repo=ChartGallery-iOS&theme=tokyonight&hide_border=true" alt="ChartGallery" />
 </a>
