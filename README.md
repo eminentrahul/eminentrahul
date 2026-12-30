@@ -87,6 +87,7 @@ $ sudo hire rahul
 
 | Project | What it is | Try it |
 |---|---|---|
+| **📊 ChartGallery** | iOS app showing 30 chart/graph types — trading candlesticks, data-science plots, business funnels — plus a live Chart Playground to edit data and copy generated Swift Charts code (SwiftUI, iOS 17+) | [Screenshots](https://github.com/eminentrahul/ChartGallery-iOS#-screenshots) · [Code](https://github.com/eminentrahul/ChartGallery-iOS) |
 | **🎟️ Eventra** | Event management platform — Next.js web, Expo Android/iOS app, 9 Node.js microservices, separate attendee / organizer / admin interfaces | [Live demo](https://eventra-ten-ashy.vercel.app/) · [Code](https://github.com/eminentrahul/eventra) |
 | **📚 AlgoPathshala** | Learn DSA in your own language — 19 concepts with interactive animations, Listen / Watch / Read, 114 coding tests, badges & PDF certificates | [Live site](https://algopathshala.netlify.app/) · [Code](https://github.com/eminentrahul/algopathshala) |
 | **📄 MD → PDF Converter** | Convert Markdown files to beautifully formatted PDF — free, instant, private, runs entirely in your browser | [Live site](https://md-to-pdf-converter.netlify.app/) · [Code](https://github.com/eminentrahul/md-to-pdf-converter) |
@@ -94,6 +95,9 @@ $ sudo hire rahul
 
 <div align="center">
 
+<a href="https://github.com/eminentrahul/ChartGallery-iOS">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=eminentrahul&repo=ChartGallery-iOS&theme=tokyonight&hide_border=true" alt="ChartGallery" />
+</a>
 <a href="https://github.com/eminentrahul/eventra">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=eminentrahul&repo=eventra&theme=tokyonight&hide_border=true" alt="Eventra" />
 </a>
