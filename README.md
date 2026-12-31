@@ -87,6 +87,7 @@ $ sudo hire rahul
 
 | Project | What it is | Try it |
 |---|---|---|
+| **🦊 Play & Learn** | Free early-learning platform for kids — *“Little Minds. Big Discoveries.”* Alphabet & Reading (A–Z phonics, letter tracing, picture–word match), worksheets by age/class, 8 games, stories & activities, and a Parent Corner with progress reports — no sign-up, progress saved on your device | [Live site](https://eminentrahul.github.io/play-and-learn/) · [Code](https://github.com/eminentrahul/play-and-learn) |
 | **🎓 JEEPathshala** | Free one-stop IIT JEE preparation for every student — 61-chapter PCM syllabus map, Hinglish concepts, 6 interactive simulations, 199 original JEE-style questions with hint ladders & Mistake Notebook, full 75-question Main-pattern mock, spaced-repetition revision, planner & analytics — no sign-up, progress saved on your device | [Live site](https://jeepathshala-jee.netlify.app/) · [Code](https://github.com/eminentrahul/jeepathshala) |
 | **🪐 Celestial Universe** | Super futuristic full-astronomical website — 3D galaxy with warp drive, planets, galaxies, black holes, constellations & cosmology, ambient sound + narrated guided tour, and a live NASA / ISRO / ESA agency feed with daily headlines & upcoming launches | [Live site](https://eminentrahul.github.io/celestial-universe/) · [Code](https://github.com/eminentrahul/celestial-universe) |
 | **📊 ChartGallery** | iOS app showing 30 chart/graph types — trading candlesticks, data-science plots, business funnels — plus a live Chart Playground to edit data and copy generated Swift Charts code (SwiftUI, iOS 17+) | [Screenshots](https://github.com/eminentrahul/ChartGallery-iOS#-screenshots) · [Code](https://github.com/eminentrahul/ChartGallery-iOS) |
@@ -97,6 +98,9 @@ $ sudo hire rahul
 
 <div align="center">
 
+<a href="https://github.com/eminentrahul/play-and-learn">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=eminentrahul&repo=play-and-learn&theme=tokyonight&hide_border=true" alt="Play & Learn" />
+</a>
 <a href="https://github.com/eminentrahul/jeepathshala">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=eminentrahul&repo=jeepathshala&theme=tokyonight&hide_border=true" alt="JEEPathshala" />
 </a>
