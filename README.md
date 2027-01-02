@@ -8,10 +8,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F05138,50:A259FF,100:0A84FF&height=220&section=header&text=Rahul%20Ravi%20Prakash&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=iOS%20Developer%20%C2%B7%20Swift%20%2F%20SwiftUI&descAlignY=58&descSize=20" alt="Rahul Ravi Prakash — iOS Developer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F05138,50:A259FF,100:0A84FF&height=220&section=header&text=Rahul%20Ravi%20Prakash&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20iOS%20Developer%20%C2%B7%20Swift%20%2F%20SwiftUI%20%2F%20Combine&descAlignY=58&descSize=20" alt="Rahul Ravi Prakash — iOS Developer" width="100%" />
 
 <a href="https://github.com/eminentrahul">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=F05138&center=true&vCenter=true&width=640&lines=Building+iOS+apps+with+Swift;Currently+learning+SwiftUI+%F0%9F%8C%B1;Ask+me+about+iOS+Development+%F0%9F%92%AC;Let%27s+build+something+people+love+%F0%9F%9A%80" alt="Building iOS apps with Swift · Currently learning SwiftUI · Ask me about iOS Development" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=F05138&center=true&vCenter=true&width=640&lines=Building+iOS+apps+with+Swift;SwiftUI%2C+Combine+%26+Swift+Concurrency;Ask+me+about+iOS+Development+%F0%9F%92%AC;Let%27s+build+something+people+love+%F0%9F%9A%80" alt="Building iOS apps with Swift · SwiftUI, Combine and Swift Concurrency · Ask me about iOS Development" />
 </a>
 
 <br/>
@@ -34,18 +34,18 @@
 
 ## 👨‍💻 About Me
 
-Hi, I'm **Rahul** — an **iOS Developer** who builds apps with **Swift**, and I'm currently levelling up in **SwiftUI** 🌱
+Hi, I'm **Rahul** — a **Senior iOS Developer** with **7.5+ years** building production apps in **Swift**, including **SwiftUI**, **Combine** and **Swift Concurrency**.
 
 - 🔭 &nbsp;I build for **iOS** — from idea and UI to a polished, shippable app
-- 🌱 &nbsp;Currently learning **SwiftUI**
+- 🌱 &nbsp;Learning in public — DSA and competitive programming, solved in **Swift** (below)
 - 💬 &nbsp;Ask me about **iOS Development**
 - 📫 &nbsp;Reach me at **[rrp.nitdgp@gmail.com](mailto:rrp.nitdgp@gmail.com)**
 
 ```swift
 struct Rahul: Developer {
-    let role     = "iOS Developer"
-    let stack    = ["Swift", "SwiftUI", "Objective-C", "Firebase"]
-    let learning = "SwiftUI"
+    let role     = "Senior iOS Developer"
+    let stack    = ["Swift", "SwiftUI", "Combine", "Swift Concurrency", "UIKit"]
+    let learning = "DSA in Swift, in public"
     let askMe    = ["iOS Development", "App UI", "Shipping apps"]
 
     func sayHello() {
@@ -95,6 +95,13 @@ $ sudo hire rahul
 | **📚 AlgoPathshala** | Learn DSA in your own language — 19 concepts with interactive animations, Listen / Watch / Read, 114 coding tests, badges & PDF certificates | [Live site](https://algopathshala.netlify.app/) · [Code](https://github.com/eminentrahul/algopathshala) |
 | **📄 MD → PDF Converter** | Convert Markdown files to beautifully formatted PDF — free, instant, private, runs entirely in your browser | [Live site](https://md-to-pdf-converter.netlify.app/) · [Code](https://github.com/eminentrahul/md-to-pdf-converter) |
 | **🕹️ Mini Games Arcade** | Six mini games & tools in one arcade — Quick Math, Pong, Rock Paper Scissors Lizard Spock, calculator, countdown timer, bookmark keeper | [Live site](https://rahul-mini-games-arcade.netlify.app/) · [Code](https://github.com/eminentrahul/mini-games-arcade) |
+
+### 🧠 Swift practice — learning in public
+
+| Repo | What it is | Start here |
+|---|---|---|
+| **📘 DSA in Swift** | Data structures & algorithms taught step by step — concept first, complexity always, runnable Swift in every lesson (Big-O, Arrays & Two Pointers, Strings & Hashing so far; Linked Lists next) | [Curriculum](https://github.com/eminentrahul/dsa-in-swift#curriculum) · [Code](https://github.com/eminentrahul/dsa-in-swift) |
+| **🏆 Competitive Programming in Swift** | Contest-style problems solved in Swift, each with the approach, complexity and traps explained — Two Sum, Valid Parentheses, Binary Search and Valid Anagram so far | [Solved problems](https://github.com/eminentrahul/swift-competitive-programming#solved-problems) · [Code](https://github.com/eminentrahul/swift-competitive-programming) |
 
 <div align="center">
 
